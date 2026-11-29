@@ -1,0 +1,83 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+    --svg-bg: #FFFFFF;
+    --svg-grid-dot: #E2E8F0;
+    --svg-node-unvisited-fill: #F1F5F9;
+    --svg-node-unvisited-stroke: #64748B;
+    --svg-node-unvisited-text: #182230;
+    --svg-node-current-fill: #DBEAFE;
+    --svg-node-current-stroke: #2563EB;
+    --svg-node-current-text: #1E40AF;
+    --svg-node-current-ring: #93C5FD;
+    --svg-node-visited-fill: #DCFCE7;
+    --svg-node-visited-stroke: #16A34A;
+    --svg-node-visited-text: #166534;
+    --svg-node-selected-fill: #EEF2FF;
+    --svg-node-selected-stroke: #4F46E5;
+    --svg-node-selected-text: #4F46E5;
+    --svg-edge-default: #94A3B8;
+    --svg-badge-bg: #FFFFFF;
+    --svg-badge-border: #CBD5E1;
+    --svg-badge-text: #182230;
+  }
+
+  .dark {
+    --svg-bg: #0F172A;
+    --svg-grid-dot: #1E293B;
+    --svg-node-unvisited-fill: #1E293B;
+    --svg-node-unvisited-stroke: #94A3B8;
+    --svg-node-unvisited-text: #F1F5F9;
+    --svg-node-current-fill: #1E3A8A;
+    --svg-node-current-stroke: #60A5FA;
+    --svg-node-current-text: #EFF6FF;
+    --svg-node-current-ring: #3B82F6;
+    --svg-node-visited-fill: #14532D;
+    --svg-node-visited-stroke: #4ADE80;
+    --svg-node-visited-text: #DCFCE7;
+    --svg-node-selected-fill: #312E81;
+    --svg-node-selected-stroke: #818CF8;
+    --svg-node-selected-text: #E0E7FF;
+    --svg-edge-default: #64748B;
+    --svg-badge-bg: #1E293B;
+    --svg-badge-border: #475569;
+    --svg-badge-text: #F1F5F9;
+  }
+
+  html {
+    font-family: var(--font-body);
+    color: #182230;
+    background-color: #F5F7FB;
+  }
+
+  html.dark {
+    color: #F1F5F9;
+    background-color: #0B1120;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
